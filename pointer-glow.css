@@ -1,4 +1,4 @@
-/* Demo: restrained brand-yellow cursor light. Interactive targets rise above it. */
+/* Demo: restrained white cursor light. Interactive targets rise above it. */
 @media (hover: hover) and (pointer: fine) {
   html[data-pointer-glow="enabled"] body { isolation: isolate; }
   .global-pointer-glow {
@@ -19,7 +19,7 @@
     will-change: transform, opacity;
   }
   html[data-pointer-glow="enabled"] .global-pointer-glow.is-visible { opacity: 1; }
-  html[data-pointer-glow="enabled"] [data-pointer-glow-target] {
+  :where(html[data-pointer-glow="enabled"]) :where([data-pointer-glow-target]) {
     position: relative;
     z-index: 2;
   }
