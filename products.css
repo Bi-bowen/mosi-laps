@@ -26,3 +26,10 @@
 @media(min-width:851px){.tour .tabs,.tour .reading{display:none}}
 @media(max-width:850px){.opening{min-height:74svh}.product .cover{min-height:41svh}.product .tour{padding-bottom:0}.product .viewer{max-width:540px}.dock{height:74px}.product .shot{width:92%;margin:auto}.product .reading{min-height:5em}}
 @media(prefers-reduced-motion:reduce){.dock{height:0}.rock{transition:none}}
+/* Keep the wordmark centered; move only the intro row. */
+.product .intro{margin-top:clamp(42px,7svh,88px)}
+.product .actions .web-preview{color:#ccc;cursor:default;outline:none}
+@media(max-width:1090px){.studio .intro{flex-direction:column;align-items:flex-start;gap:16px}.studio .actions{margin:0}}
+@media(max-width:650px){.product .intro{margin-top:36px}.studio .actions{width:100%;display:grid;grid-template-columns:1fr 1fr}.studio .actions .cta{grid-column:1/-1}.studio .actions>*{padding:13px 4px;gap:7px}}
+@media(min-width:851px) and (max-height:840px){.product .intro{margin-top:42px;padding-block:24px}}
+@media(max-width:850px){.product .intro{padding-block:20px 92px}.product .cover{min-height:36svh}}

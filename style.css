@@ -6,3 +6,19 @@ html::-webkit-scrollbar{display:none}
 .home{--yellow:#fff}
 body>header{flex-shrink:0}
 @media(max-width:850px){body>header{height:auto;flex-wrap:wrap;padding:18px 0;gap:8px}body>header nav{width:100%;justify-content:flex-start;gap:24px}body>header .brand{font-size:16px}}
+/* Limit selection suppression to the presentation and control surfaces. */
+:where(body > header, .home .hero, .product .opening, button, .backtop, img, .rock-canvas) {
+  -webkit-user-select: none;
+  user-select: none;
+}
+:where(img, a[draggable="false"]) { -webkit-user-drag: none; }
+:where(.rail p, .reading, .answers, .service-card, #mini p) {
+  -webkit-user-select: text;
+  user-select: text;
+}
+:where(a, button, summary) {
+  -webkit-tap-highlight-color: color-mix(in srgb, var(--yellow) 22%, transparent);
+}
+@media (pointer: coarse) {
+  :is(a, button:enabled, summary):active { outline: 2px solid var(--yellow); outline-offset: 2px; }
+}
